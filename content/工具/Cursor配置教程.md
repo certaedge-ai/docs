@@ -28,7 +28,7 @@ updatedAt: "2026-10-29"
 
 ## 2. 选择模型并发起请求
 
-在当前版本允许添加自定义模型时，添加从平台复制的完整 ID 并启用。回到聊天窗口明确选择这个模型，不使用 Auto 模式做首次验证。
+在当前版本允许添加自定义模型时，添加从平台复制的完整 ID 并启用（可优先在[公开模型目录](https://certaedge.com/api/model-catalog/)核对 [deepseek-v4-pro](https://certaedge.com/api/model-catalog/model/deepseek-v4-pro)、[gpt-6.1-sol](https://certaedge.com/api/model-catalog/model/gpt-6.1-sol) 或 [gpt-5.6-luna](https://certaedge.com/api/model-catalog/model/gpt-5.6-luna) 的可用性，也可查看[模型选型与协议速查](/getting-started/model-selection)）。回到聊天窗口明确选择这个模型，不使用 Auto 模式做首次验证。
 
 发送一条短消息，再打开<PlatformLink to="logs">使用日志</PlatformLink>核对。只有看到预期的模型调用，才能确认当前会话实际经过 CertaEdge。
 

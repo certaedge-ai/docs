@@ -7,7 +7,7 @@ updatedAt: "2026-10-29"
 
 # Claude Code 配置教程
 
-先准备 CertaEdge <PlatformLink to="keys">API Key</PlatformLink>和支持 **Anthropic Messages 与工具调用**的<PlatformLink to="models">模型 ID</PlatformLink>。
+先准备 CertaEdge <PlatformLink to="keys">API Key</PlatformLink>和支持 **Anthropic Messages 与工具调用**的<PlatformLink to="models">模型 ID</PlatformLink>（例如当前可用的 [deepseek-v4-pro](https://certaedge.com/api/model-catalog/model/deepseek-v4-pro)，更多见[模型选型与协议速查](/getting-started/model-selection)）。
 
 ## 1. 安装并检查
 

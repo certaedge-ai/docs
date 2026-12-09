@@ -28,7 +28,7 @@ Confirm the address override is active before testing the key, so the platform k
 
 ## 2. Select a model and send a request {#_2-选择模型并发起请求}
 
-If your version allows custom models, add and enable the complete ID copied from the platform. Explicitly select it in chat. Avoid Auto mode for the first verification.
+If your version allows custom models, add and enable the complete ID copied from the platform (check live availability for [deepseek-v4-pro](https://certaedge.com/api/model-catalog/model/deepseek-v4-pro), [gpt-6.1-sol](https://certaedge.com/api/model-catalog/model/gpt-6.1-sol), or [gpt-5.6-luna](https://certaedge.com/api/model-catalog/model/gpt-5.6-luna) in the [public model reference](https://certaedge.com/api/model-catalog/), or see [Model Selection and Protocol Quick Reference](/en/getting-started/model-selection)). Explicitly select it in chat. Avoid Auto mode for the first verification.
 
 Send a short message, then check <PlatformLink to="logs">Usage Logs</PlatformLink>. The expected model request must appear there before you can confirm the session is using CertaEdge.
 
