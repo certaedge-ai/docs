@@ -25,6 +25,11 @@ if (publicSite) {
   assert.match(llms, /^# CertaEdge Documentation\n\n> /)
   const entries = [...llms.matchAll(/^- \[.+?\]\((https:\/\/[^)\s]+)\)/gm)].map((match) => match[1])
   assert.deepEqual(entries.sort(), [...actual].sort(), '文档索引应与公开站点地图一一对应')
+  const llmsFull = readFileSync(resolve(output, 'llms-full.txt'), 'utf8')
+  assert.match(llmsFull, /^# CertaEdge Documentation \(Full Corpus\)/)
+  for (const url of actual) {
+    assert.ok(llmsFull.includes(`Source: ${url}`), `llms-full.txt 缺少文档来源：${url}`)
+  }
 }
 
 for (const entry of readdirSync(output, { recursive: true })) {
@@ -40,7 +45,13 @@ for (const file of files) {
   assert.doesNotMatch(html, /aria-label="[^"]*\{#/, `标题读屏标签不应包含锚点语法：${file}`)
   if (publicSite) {
     assert.doesNotMatch(html, /<meta[^>]*content="[^"]*noindex/i, file)
-    assert.ok(html.includes(`rel="canonical" href="${origin}${file.replace(/(^|\/)index\.html$/, '$1')}"`), file)
+    const canonicalUrl = `${origin}${file.replace(/(^|\/)index\.html$/, '$1')}`
+    assert.ok(html.includes(`rel="canonical" href="${canonicalUrl}"`), file)
+    assert.ok(html.includes('hreflang="zh-CN"'), `缺少中文 hreflang：${file}`)
+    assert.ok(html.includes('hreflang="en-US"'), `缺少英文 hreflang：${file}`)
+    assert.ok(html.includes('hreflang="x-default"'), `缺少 x-default hreflang：${file}`)
+    assert.ok(html.includes(`property="og:url" content="${canonicalUrl}"`), `缺少 og:url：${file}`)
+    assert.ok(html.includes('type="application/ld+json"'), `缺少结构化数据 JSON-LD：${file}`)
   }
   const english = file.startsWith('en/')
   assert.ok(html.includes(`lang="${english ? 'en-US' : 'zh-CN'}"`), `页面语言标记不正确：${file}`)
