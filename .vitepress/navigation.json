@@ -27,6 +27,12 @@
         "textEn": "Base URL and models"
       },
       {
+        "text": "模型选型与协议速查",
+        "file": "入门/模型选型与对比.md",
+        "route": "/getting-started/model-selection",
+        "textEn": "Model selection & protocols"
+      },
+      {
         "text": "完成第一次调用",
         "file": "入门/首次调用.md",
         "route": "/getting-started/first-request",
@@ -49,6 +55,12 @@
         "file": "生成任务/接入总览.md",
         "route": "/generation/",
         "textEn": "Overview"
+      },
+      {
+        "text": "图片生成 API",
+        "file": "生成任务/图片生成API.md",
+        "route": "/generation/images",
+        "textEn": "Image generation API"
       },
       {
         "text": "视频生成与下载",

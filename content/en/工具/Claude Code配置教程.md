@@ -7,7 +7,7 @@ updatedAt: "2026-10-29"
 
 # Claude Code Setup {#claude-code-配置教程}
 
-Have your CertaEdge <PlatformLink to="keys">API Key</PlatformLink> and a <PlatformLink to="models">model ID</PlatformLink> that supports **Anthropic Messages and tool calling** ready.
+Have your CertaEdge <PlatformLink to="keys">API Key</PlatformLink> and an available <PlatformLink to="models">model ID</PlatformLink> that supports **Anthropic Messages and tool calling** ready (for example [deepseek-v4-pro](https://certaedge.com/api/model-catalog/model/deepseek-v4-pro); see [Model Selection and Protocol Quick Reference](/en/getting-started/model-selection) for alternatives).
 
 ## 1. Install and check {#_1-安装并检查}
 
